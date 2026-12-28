@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article (see preferred-citation) and this software archive."
+title: "pN0-GC-stromal-signature: analysis code for a stroma-related 10-gene recurrence score in node-negative gastric cancer"
+version: 1.0.0
+date-released: "2026-12-31"
+license: MIT
+repository-code: "https://github.com/guxp5/pN0-GC-stromal-signature"
+doi: "10.5281/zenodo.XXXXXXX"
+authors:
+  - family-names: "Gu"
+    given-names: "Xiangpeng"
+    affiliation: "The Seventh Affiliated Hospital, Sun Yat-sen University"
+    orcid: "https://orcid.org/0009-0003-6699-1695"
+  - family-names: "Sun"
+    given-names: "Yu"
+    affiliation: "The Seventh Affiliated Hospital, Sun Yat-sen University"
+keywords:
+  - gastric cancer
+  - lymph node-negative
+  - recurrence
+  - prognostic gene signature
+  - tumour stroma
+  - epithelial-mesenchymal transition
+  - bioinformatics
+abstract: >-
+  Python 3.13 analysis code for a retrospective multi-cohort analysis of public transcriptomic data
+  (ACRG/GSE62254, GSE26253, GSE26899/GSE26901, TCGA-STAD, GSE13861): data download and preprocessing,
+  LASSO-Cox signature discovery, validation, pN0 nomogram, sensitivity analyses and biological
+  characterisation, with the pre-specified analysis plan and deviation log.
+preferred-citation:
+  type: article
+  title: "A stroma-related 10-gene score for recurrence risk in node-negative gastric cancer: a retrospective multi-cohort analysis of public transcriptomic data"
+  authors:
+    - family-names: "Gu"
+      given-names: "Xiangpeng"
+    - family-names: "Sun"
+      given-names: "Yu"
+  journal: "Discover Oncology"
+  year: 2027

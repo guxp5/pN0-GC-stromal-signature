@@ -1,0 +1,18 @@
+# Input data and generated results are not part of the repository (public data; re-create with run_all.sh)
+data/
+results/
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.part
+*.log
