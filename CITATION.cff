@@ -5,7 +5,7 @@ version: 1.0.0
 date-released: "2026-12-31"
 license: MIT
 repository-code: "https://github.com/guxp5/pN0-GC-stromal-signature"
-doi: "10.5281/zenodo.XXXXXXX"
+doi: "10.5281/zenodo.25759970"
 authors:
   - family-names: "Gu"
     given-names: "Xiangpeng"
