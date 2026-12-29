@@ -4,7 +4,7 @@ Analysis code for:
 
 > [Author names]. **A stroma-related 10-gene score for recurrence risk in node-negative gastric cancer: a retrospective multi-cohort analysis of public transcriptomic data.** *Discover Oncology* (in press). <https://doi.org/[article> DOI]
 
-Software archive: <https://doi.org/10.5281/zenodo.XXXXXXX> (version 1.0.0).
+Software archive: <https://doi.org/10.5281/zenodo.25759969> (version 1.0.1).
 
 The code derives a 10-gene recurrence score in the ACRG cohort (LASSO-Cox, 257 M0 patients) and validates the locked score in GSE26253 (pre-specified primary validation), GSE26899/GSE26901 (KUGH + KUCM), TCGA-STAD and GSE13861, including the external node-negative (pN0) patients. It also covers the exploratory pN0 nomogram, the sensitivity and comparator analyses (including a generic Hallmark EMT score) and the biological characterisation (GSEA, ssGSEA). All analyses use public data. **This repository contains no data**: the scripts download every input from its public source.
 
